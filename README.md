@@ -45,14 +45,14 @@ Coding agents make engineers faster and, quietly, worse at the job. aiworklab is
 - **Explain-to-merge.** For agent-written changes of 30 lines or more, `git merge`, `git push` to a protected branch, `gh pr merge` and `glab mr merge` wait for a 2 to 3 sentence explanation in your own words.
 - **Checked by your model.** The explanation and the diff go to the model you already use. A vague or wrong explanation gets feedback on what it misses, not the answer.
 - **Force-merge, on the record.** You can always skip the explanation; you give a reason and it is logged on your machine.
-- **Any model, local-first.** Anthropic, OpenAI, Google, OpenRouter, Bedrock, Azure, Ollama, LM Studio and more. Sessions stay on your machine.
+- **Your own model, local-first.** On first launch, sign in with your ChatGPT, Claude or GitHub Copilot account, or use an API key (Anthropic, OpenAI, Google, OpenRouter, Ollama and more). Prompts go straight to your provider, and sessions stay on your machine.
 - **One command to install.** Free software under MIT, built in public by GitHub Actions and published with SHA-256 checksums. A fork of [OpenCode](https://github.com/anomalyco/opencode).
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/ai-worklab/aiworklab/main/install | bash
 ```
 
-Then run `aiworklab` in any project.
+Then run `aiworklab` in any project and sign in.
 
 [Source code](https://github.com/ai-worklab/aiworklab) · [How explain-to-merge works](https://github.com/ai-worklab/aiworklab#explain-to-merge) · [Releases](https://github.com/ai-worklab/aiworklab/releases) · [Report a bug](https://github.com/ai-worklab/aiworklab/issues)
 
